@@ -8,9 +8,9 @@ description: Use first for any AddToWallet task (Apple Wallet / Google Wallet pa
 AddToWallet creates and manages Apple Wallet and Google Wallet passes. The `addtowallet` MCP server exposes the account's passes, customers, notifications and settings as `atw_*` tools.
 
 ## Authentication
-- Credentials are configured on the MCP connection (an API key sent as `Authorization: Bearer <key>`), never in chat. **Never ask the user to paste an API key or password into the conversation.** If a tool returns an authentication error, tell the user to set `ATW_API_KEY` (create one in the AddToWallet dashboard) and restart the client.
+- Credentials are configured on the MCP connection (an API key sent as `Authorization: Bearer <key>`), never in chat. **Never ask the user to paste an API key or password into the conversation.** If a tool returns an authentication error, tell the user to add their API key in the plugin's settings (Claude Code) or set the `ATW_API_KEY` environment variable (Cursor, Codex, Gemini CLI), create one in the AddToWallet dashboard if needed, and restart the client.
 - To confirm the connection works, call `atw_get_current_user`, then `atw_get_plan_details` to learn plan limits.
-- If the user has several workspaces (client accounts), call `atw_get_workspaces` and ask which one to use. Workspace scope is set with the `ATW_WORKSPACE_ID` setting on the connection.
+- If the user has several workspaces (client accounts), call `atw_get_workspaces` and ask which one to use. Workspace scope is configured on the connection, not in chat.
 
 ## Safety rules
 1. Read before you write: fetch the object (`atw_get_card`, `atw_get_group`, ...) and show the user what will change.

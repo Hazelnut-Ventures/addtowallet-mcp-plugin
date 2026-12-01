@@ -14,7 +14,10 @@ All four share `skills/` (9 skills; start with `addtowallet-getting-started`).
 ## Setup
 
 1. In the AddToWallet dashboard, create an API key.
-2. `export ATW_API_KEY=<key>` (optionally `ATW_WORKSPACE_ID=<id>` for a client workspace). Never paste the key into a chat.
+2. Install the plugin for your tool (below).
+   - **Claude Code** asks for the key when you enable the plugin and stores it as a sensitive setting.
+   - **Cursor, Codex, Gemini CLI** read it from the `ATW_API_KEY` environment variable: `export ATW_API_KEY=<key>` (Cursor can also use `ATW_WORKSPACE_ID` for a client workspace).
+   Never paste the key into a chat.
 3. Install:
    - **Claude Code:** `/plugin marketplace add Hazelnut-Ventures/addtowallet-mcp-plugin`, then `/plugin install addtowallet@addtowallet`
    - **Gemini CLI:** `gemini extensions install https://github.com/Hazelnut-Ventures/addtowallet-mcp-plugin`

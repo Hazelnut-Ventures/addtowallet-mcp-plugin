@@ -20,7 +20,15 @@
   ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://addtowallet.co/privacy-policy/",
-  "license": "MIT"
+  "license": "MIT",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "AddToWallet API key",
+      "description": "Your AddToWallet API key (create one in the AddToWallet dashboard). Stored securely and sent only to mcp.addtowallet.co.",
+      "sensitive": true
+    }
+  }
 }

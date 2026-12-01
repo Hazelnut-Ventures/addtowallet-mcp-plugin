@@ -14,4 +14,4 @@ Tools: `atw_get_team_members`, `atw_get_teams`, `atw_add_team_member(email, role
 - **Client workspaces**: `atw_create_workspace(name)`; check `atw_get_workspace_stats` before allocating credits with `atw_allocate_workspace_credits` (confirm the amount, it comes from the parent account).
 - **Delete workspace**: irreversible and removes its passes. Require the user to type the workspace name back before calling `atw_delete_workspace`.
 
-Workspace-scoped work: the connection's `ATW_WORKSPACE_ID` setting determines which workspace other tools act on.
+Workspace-scoped work: the connection's workspace setting determines which workspace other tools act on.
