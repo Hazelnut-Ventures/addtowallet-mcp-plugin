@@ -5,6 +5,7 @@ Create and manage Apple Wallet and Google Wallet passes (loyalty cards, tickets,
 | Platform | Manifest | MCP connection |
 | --- | --- | --- |
 | Claude Code / Claude | `.claude-plugin/plugin.json` (+ `marketplace.json`) | `.mcp.json` |
+| Cursor | `.cursor-plugin/plugin.json` | `mcp.json` |
 | Codex (OpenAI) | `.codex-plugin/plugin.json` | `.codex.mcp.json` |
 | Gemini CLI | `gemini-extension.json` + `GEMINI.md` | inline |
 
@@ -15,6 +16,7 @@ All platforms share `skills/` (9 skills; start with `addtowallet-getting-started
 1. In the AddToWallet dashboard, create an API key.
 2. Install:
    - **Claude Code:** `/plugin marketplace add Hazelnut-Ventures/addtowallet-mcp-plugin`, then `/plugin install addtowallet@addtowallet`. It asks for your API key and stores it as a sensitive setting.
+   - **Cursor:** `export ATW_API_KEY=<key>` (optionally `ATW_WORKSPACE_ID`), then symlink this folder to `~/.cursor/plugins/local/addtowallet`, or install from the marketplace once listed
    - **Gemini CLI:** `export ATW_API_KEY=<key>`, then `gemini extensions install https://github.com/Hazelnut-Ventures/addtowallet-mcp-plugin`
    - **Codex:** `export ATW_API_KEY=<key>`, then install from the plugin directory once listed.
 
