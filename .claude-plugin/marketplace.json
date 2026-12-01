@@ -1,6 +1,9 @@
 {
   "name": "addtowallet",
-  "owner": { "name": "Hazelnut Ventures", "email": "support@addtowallet.co" },
+  "owner": {
+    "name": "Hazelnut Ventures",
+    "email": "support@addtowallet.co"
+  },
   "plugins": [
     {
       "name": "addtowallet",
@@ -8,5 +11,6 @@
       "description": "Create and manage Apple Wallet and Google Wallet passes with AddToWallet.",
       "version": "1.0.0"
     }
-  ]
+  ],
+  "description": "AddToWallet plugins for creating and managing Apple Wallet and Google Wallet passes."
 }
