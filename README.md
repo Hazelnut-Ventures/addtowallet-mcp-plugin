@@ -4,12 +4,12 @@ Create and manage Apple Wallet and Google Wallet passes (loyalty cards, tickets,
 
 | Platform | Manifest | MCP connection |
 | --- | --- | --- |
-| Claude Code / Claude | `.claude-plugin/plugin.json` (+ `marketplace.json`) | `.mcp.json` |
+| Claude Code / Claude | `claude/.claude-plugin/plugin.json` (marketplace: `.claude-plugin/marketplace.json`) | `claude/.mcp.json` |
 | Cursor | `.cursor-plugin/plugin.json` | `mcp.json` |
 | Codex (OpenAI) | `.codex-plugin/plugin.json` | `.codex.mcp.json` |
 | Gemini CLI | `gemini-extension.json` + `GEMINI.md` | inline |
 
-All platforms share `skills/` (9 skills; start with `addtowallet-getting-started`).
+Claude lives in the `claude/` sub-folder (that is the folder to submit to Claude's plugin directory); Cursor, Codex and Gemini use the repo root. All platforms share the same skills (`skills/`, mirrored in `claude/skills/`) (9 skills; start with `addtowallet-getting-started`).
 
 ## Setup
 

@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "addtowallet",
-      "source": "./",
+      "source": "./claude",
       "description": "Create and manage Apple Wallet and Google Wallet passes with AddToWallet.",
       "version": "1.0.0"
     }
