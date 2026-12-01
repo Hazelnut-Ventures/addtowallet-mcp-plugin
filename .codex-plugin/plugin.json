@@ -39,5 +39,6 @@
     ],
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png"
-  }
+  },
+  "license": "MIT"
 }
