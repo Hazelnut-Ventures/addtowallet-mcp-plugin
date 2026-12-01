@@ -1,0 +1,11 @@
+{
+  "name": "addtowallet",
+  "version": "1.0.0",
+  "description": "Create and manage Apple Wallet and Google Wallet passes (loyalty cards, tickets, coupons, memberships) with AddToWallet: bulk and dynamic passes, customer groups, check-ins, notifications and analytics.",
+  "author": { "name": "Hazelnut Ventures", "email": "support@addtowallet.co" },
+  "homepage": "https://addtowallet.co",
+  "repository": "https://github.com/Hazelnut-Ventures/addtowallet-mcp-plugin",
+  "keywords": ["apple-wallet", "google-wallet", "passes", "loyalty", "tickets", "coupons", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

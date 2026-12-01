@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "addtowallet": {
+      "url": "https://mcp.addtowallet.co/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:ATW_API_KEY}",
+        "X-ATW-Workspace-Id": "${env:ATW_WORKSPACE_ID}"
+      }
+    }
+  }
+}

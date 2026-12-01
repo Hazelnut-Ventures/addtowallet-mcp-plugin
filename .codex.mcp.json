@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "addtowallet": {
+      "type": "http",
+      "url": "https://mcp.addtowallet.co/mcp",
+      "bearer_token_env_var": "ATW_API_KEY"
+    }
+  }
+}
